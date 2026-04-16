@@ -1,0 +1,7 @@
+a:26:{s:13:"activitytypes";s:12:"活动类型";s:22:"automaticallypopulated";s:12:"自动填充";s:12:"crontaskname";s:33:"填充自动号码自定义字段";s:13:"decimalplaces";s:12:"小数位数";s:23:"defaultvalueconfigerror";s:48:"默认值必须介于最小值和最大值之间";s:7:"display";s:18:"文本显示方式";s:12:"display_help";s:232:"如何显示字段的值。使用以下占位符：
+
+* **{value}** - 以通用格式显示值（在字段中配置小数的浮点数）
+* **$ {value}** - 以美元计算的价格
+* **{value} hrs** - 以小时为单位的持续时间";s:23:"displayvalueconfigerror";s:19:"Invalid placeholder";s:15:"displaywhenzero";s:17:"Display when zero";s:20:"displaywhenzero_help";s:307:"如何显示字段值为“0”时的值。例如，在价格的情况下，你可以显示“免费”这个词，但在持续时间的情况下，你可能想让它空着，因为这意味着持续时间没有估计。
+
+如果您不想在值设置为“0”时显示任何内容，则将其保留为空。";s:9:"fieldtype";s:12:"字段类型";s:14:"fieldtype_help";s:174:"选择要设置的数字字段的类型。有些选项需要在课程设置页面中手动输入，而其他选项将自动填充值，例如课程中指定活动的数量。";s:12:"genericfield";s:33:"任何数值数据的通用字段";s:21:"headerdisplaysettings";s:12:"显示格式";s:15:"invalidprovider";s:18:"Incorrect provider";s:11:"manualinput";s:12:"手动输入";s:12:"maximumvalue";s:9:"最大值";s:17:"maximumvalueerror";s:28:"值必须小于或等于{$a}";s:12:"minimumvalue";s:9:"最小值";s:23:"minimumvalueconfigerror";s:30:"最小值必须小于最大值";s:17:"minimumvalueerror";s:28:"值必须大于或等于{$a}";s:15:"missingrequired";s:25:"缺少实例ID或字段ID";s:13:"nofactivities";s:21:"课程活动的数量";s:10:"pluginname";s:6:"数字";s:16:"privacy:metadata";s:54:"数字自定义字段插件不存储任何个人数据";s:16:"specificsettings";s:18:"数字字段设置";}

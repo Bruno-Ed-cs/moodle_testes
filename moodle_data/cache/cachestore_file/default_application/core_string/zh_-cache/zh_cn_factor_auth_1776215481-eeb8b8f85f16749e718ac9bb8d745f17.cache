@@ -1,0 +1,1 @@
+a:6:{s:4:"info";s:59:"检查作为 MFA 因子登录时使用的身份验证类型";s:10:"pluginname";s:12:"验证类型";s:16:"privacy:metadata";s:60:"身份验证因素类型插件不会存储任何个人数据";s:17:"settings:goodauth";s:18:"因素验证类型";s:22:"settings:goodauth_help";s:118:"选择要用作 MFA 要素的所有身份验证类型。任何未选择的类型在 MFA 中都不会被视为失败。";s:16:"summarycondition";s:26:"身份验证类型为 {$a}";}

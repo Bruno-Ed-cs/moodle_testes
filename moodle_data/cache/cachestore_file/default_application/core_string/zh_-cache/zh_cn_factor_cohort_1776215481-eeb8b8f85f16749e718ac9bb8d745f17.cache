@@ -1,0 +1,1 @@
+a:5:{s:10:"pluginname";s:6:"队列";s:16:"privacy:metadata";s:47:"Cohort factor 插件不存储任何个人数据";s:15:"settings:cohort";s:18:"未通过的队列";s:20:"settings:cohort_help";s:111:"选择不会通过此因素的群组。这使您可以强制这些群组使用其他因素进行身份验证。";s:16:"summarycondition";s:58:"在任何上下文中均未分配以下任何群组：{$a}";}

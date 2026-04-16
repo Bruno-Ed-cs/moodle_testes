@@ -1,0 +1,3 @@
+a:6:{s:27:"capability:cannotpassfactor";s:41:"阻止角色通过 MFA 用户能力因子";s:10:"pluginname";s:12:"用户权限";s:16:"privacy:metadata";s:54:"用户权限因素插件不会存储任何个人数据";s:20:"settings:adminpasses";s:36:"网站管理员可以通过此因素";s:25:"settings:adminpasses_help";s:346:"默认情况下，管理员会通过所有功能检查，包括使用“factor/capability：cannotpassfactor”的检查，这意味着他们将无法通过此因素。
+    如果选中，则如果所有站点管理员没有其他角色的此功能，则他们将通过此因素。
+    如果未选中，站点管理员将无法通过此因素。";s:16:"summarycondition";s:101:"在任何角色（包括站点管理员）中都没有 factor/capability：cannotpassfactor 功能。";}

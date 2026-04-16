@@ -1,0 +1,26 @@
+a:93:{s:5:"adhoc";s:9:"临时的";s:11:"adhoctaskid";s:19:"临时任务ID:{$a}";s:12:"adhoctaskrun";s:27:"临时任务运行已启动";s:10:"adhoctasks";s:12:"临时任务";s:13:"adhoctasksdue";s:21:"到期的临时任务";s:16:"adhoctasksfailed";s:18:"临时任务失败";s:16:"adhoctasksfuture";s:21:"未来的临时任务";s:17:"adhoctasksrunning";s:27:"正在运行的临时任务";s:4:"asap";s:6:"尽快";s:10:"adhocempty";s:24:"临时任务队列为空";s:14:"adhocqueuesize";s:34:"临时任务队列有{$a}个任务";s:13:"adhocqueueold";s:56:"最早的未处理任务是 {$a->age}，大于 {$a->max}";s:16:"backtoadhoctasks";s:18:"返回临时任务";s:20:"backtoscheduledtasks";s:21:"返回预定的任务";s:8:"blocking";s:6:"封锁";s:25:"cannotfindthepathtothecli";s:142:"找不到PHP CLI可执行文件的路径，因此任务执行中止。请在站点管理/服务器/系统路径中设置“PHP CLI路径”。";s:15:"checkadhocqueue";s:18:"临时任务队列";s:16:"checkcronrunning";s:10:"Cron运行";s:17:"checkmaxfaildelay";s:24:"任务最大失败延迟";s:9:"classname";s:6:"类名";s:21:"checklongrunningtasks";s:24:"长时间运行的任务";s:25:"checklongrunningtaskcount";s:31:"长时间运行的任务：{$a}";s:22:"clearfaildelay_confirm";s:108:"确定要清除任务'{$a}'的失败延迟吗？清除延迟后，该任务将按照其正常计划运行。";s:9:"component";s:6:"组件";s:13:"corecomponent";s:6:"核心";s:12:"crondisabled";s:100:"Cron已禁用。不会启动任何新任务。在再次启用之前，系统将无法正常工作。";s:6:"cronok";s:22:"Cron正在频繁运行";s:7:"default";s:6:"默认";s:8:"defaultx";s:16:"默认值：{$a}";s:8:"disabled";s:6:"关闭";s:13:"disabled_help";s:88:"Cron不会执行被关闭的工作安排，但它们仍然可由CLI工具手动执行。";s:16:"edittaskschedule";s:25:"编辑计划任务：{$a}";s:12:"enablerunnow";s:39:"允许“现在运行”预定的任务";s:17:"enablerunnow_desc";s:268:"允许管理员立即运行单个计划任务，而不是等待它按计划运行。该功能需要在系统路径中设置“PHP CLI 路径”（pathtophp）。该任务在 Web 服务器上运行，因此您可能希望禁用此功能以避免潜在的性能问题。";s:9:"faildelay";s:12:"故障延迟";s:6:"failed";s:9:"失败了";s:13:"fromcomponent";s:19:"来自组件：{$a}";s:8:"hostname";s:9:"主机名";s:13:"lastcronstart";s:41:"自上次cron运行以来的时间：{$a}";s:11:"lastruntime";s:12:"最后运行";s:11:"lastupdated";s:19:"上次更新{$a}。";s:11:"nextruntime";s:12:"下次运行";s:11:"noclassname";s:15:"未指定类名";s:7:"notasks";s:21:"没有任务要运行";s:7:"payload";s:6:"负载";s:3:"pid";s:3:"PID";s:14:"plugindisabled";s:15:"插件已关闭";s:10:"pluginname";s:18:"计划任务设置";s:19:"resettasktodefaults";s:30:"恢复计划任务为默认值";s:24:"resettasktodefaults_help";s:81:"将会放弃任何本地所做的修改，并将此工作恢复到原始设置。";s:14:"run_adhoctasks";s:18:"执行临时任务";s:15:"runningalltasks";s:18:"运行所有任务";s:18:"runningfailedtasks";s:21:"运行失败的任务";s:12:"runningtasks";s:21:"正在运行的任务";s:6:"runnow";s:12:"立即运行";s:8:"runagain";s:15:"再运行一次";s:16:"runadhoc_confirm";s:75:"任务将在web服务器上运行，可能需要一些时间才能完成。";s:8:"runadhoc";s:36:"现在可以执行临时任务吗？";s:12:"runadhoctask";s:41:"运行 '{$a->task}' 任务ID {$a->taskid}";s:13:"runadhoctasks";s:25:"运行所有 '{$a}'任务";s:19:"runadhoctasksfailed";s:29:"运行失败的 '{$a}' 任务";s:14:"runnow_confirm";s:127:"是否确实要立即运行此任务“{$a}”？该任务将在web服务器上运行，可能需要一些时间才能完成。";s:12:"runclassname";s:12:"运行所有";s:22:"runclassnamefailedonly";s:18:"运行全部失败";s:10:"runpattern";s:12:"运行模式";s:9:"scheduled";s:9:"预定的";s:14:"scheduledtasks";s:12:"计划任务";s:28:"scheduledtaskchangesdisabled";s:48:"在Moodle配置中已经禁止修改计划任务";s:8:"slowtask";s:28:"任务运行时间超过{$a}";s:7:"showall";s:12:"显示所有";s:14:"showfailedonly";s:15:"仅显示失败";s:11:"showsummary";s:24:"显示临时任务摘要";s:7:"started";s:6:"开始";s:7:"taskage";s:12:"运行时间";s:11:"taskdetails";s:68:"任务运行时间超过 {$a->time} (max {$a->maxtime}): {$a->count}";s:12:"taskdisabled";s:21:"计划任务已关闭";s:12:"taskfailures";s:16:"{$a}任务失败";s:6:"taskid";s:9:"任务 ID";s:8:"tasklogs";s:12:"任务日志";s:14:"tasknofailures";s:18:"没有任务失败";s:15:"taskrunningtime";s:22:"任务已为{$a}运行";s:15:"taskscheduleday";s:3:"日";s:20:"taskscheduleday_help";s:255:"任务计划的 Day of month 字段。该字段使用与 unix cron 相同的格式。一些示例包括：
+
+* <strong>*</strong> 每天
+* <strong>*/2</strong> 每 2 天
+* <strong>1</strong> 每月第一天
+* <strong>1.15</strong> 每月的 1 号和 15 号";s:21:"taskscheduledayofweek";s:9:"星期几";s:26:"taskscheduledayofweek_help";s:235:"任务计划的星期字段。该字段使用与 unix cron 相同的格式。一些示例包括：
+
+* <strong>*</strong> 每天
+* <strong>0</strong> 每周日
+* <strong>每周六 6</strong> 次
+* <strong>1,5</strong> 每周一和周五";s:16:"taskschedulehour";s:3:"时";s:21:"taskschedulehour_help";s:305:"任务计划的 Hour 字段。该字段使用与 unix cron 相同的格式。一些示例包括：
+
+* <strong>*</strong> 每小时
+* <strong>*/2</strong> 每 2 小时
+* <strong>2-10</strong> 凌晨 2 点至 10 点（含）每小时一班
+* <strong>2,6,9</strong> 凌晨 2 点、早上 6 点和上午 9 点";s:18:"taskscheduleminute";s:3:"分";s:23:"taskscheduleminute_help";s:299:"任务计划的 Minute 字段。该字段使用与 unix cron 相同的格式。一些示例包括：
+
+* <strong>*</strong> 每分钟
+* <strong>*/5</strong> 每 5 分钟
+* <strong>2-10</strong> 整点（含）后 2 点到 10 点之间的每分钟
+* <strong>2,6,9</strong> 小时后 2、6 和 9 分钟";s:17:"taskschedulemonth";s:3:"月";s:22:"taskschedulemonth_help";s:247:"任务计划的 Month 字段。该字段使用与 unix cron 相同的格式。一些示例包括：
+
+* <strong>*</strong> 每月
+* <strong>*/2</strong> 每两个月
+* <strong>每年 1 月 1</strong> 次
+* <strong>1,5</strong> 每年 1 月和 5 月";s:16:"privacy:metadata";s:54:"预定任务配置插件不存储任何个人数据。";s:8:"viewlogs";s:19:"查看{$a}的日志";}

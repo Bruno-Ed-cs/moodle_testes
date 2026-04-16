@@ -1,0 +1,1 @@
+a:7:{s:10:"pluginname";s:7:"YouTube";s:15:"pluginname_help";s:68:"视频分享网站youtube.com。支持视频和播放列表链接。";s:16:"privacy:metadata";s:49:"Youtube媒体插件不存储任何个人数据。";s:13:"supportsvideo";s:13:"YouTube视频";s:16:"supportsplaylist";s:19:"YouTube播放列表";s:8:"nocookie";s:21:"使用无cookie域名";s:13:"nocookie_desc";s:157:"使用youtubenocookie.com域名嵌入视频。这减少了嵌入中使用的第三方cookie的数量。这个域名也不会被一些广告拦截器拦截。";}

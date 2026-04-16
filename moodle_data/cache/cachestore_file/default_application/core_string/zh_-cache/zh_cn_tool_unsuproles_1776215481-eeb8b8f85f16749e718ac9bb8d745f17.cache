@@ -1,0 +1,1 @@
+a:6:{s:12:"contextlevel";s:12:"场景级别";s:5:"count";s:6:"总数";s:13:"confirmdelete";s:136:"是否确实要删除上下文级别 “{$a->role}” 中角色 “{-level}” 的所有不受支持的角色分配 “{$a->level}”？";s:10:"noprolbems";s:33:"没有不支持的角色分配。";s:10:"pluginname";s:24:"不支持的角色分配";s:16:"privacy:metadata";s:60:"不支持的角色分配插件不存储任何个人数据。";}

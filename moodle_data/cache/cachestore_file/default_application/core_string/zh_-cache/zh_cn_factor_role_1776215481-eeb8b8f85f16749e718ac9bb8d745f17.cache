@@ -1,0 +1,1 @@
+a:5:{s:10:"pluginname";s:6:"角色";s:16:"privacy:metadata";s:48:"角色因子插件不存储任何个人数据。";s:14:"settings:roles";s:18:"不通过的角色";s:19:"settings:roles_help";s:105:"选择不会通过此系数的角色。这允许强制这些角色使用其他因素进行身份验证。";s:16:"summarycondition";s:61:"在任何上下文中都没有分配以下任何角色：{$a}";}
